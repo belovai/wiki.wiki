@@ -22,7 +22,7 @@ _[source](https://serverfault.com/questions/716350/mount-nfs-volume-on-ubuntu-li
 sudo service nfs-kernel-server restart
 ```
 
-## List mounts
+## List exports
 
 ```bash
 showmount -e localhost
