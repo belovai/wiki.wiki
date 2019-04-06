@@ -37,3 +37,8 @@ lsb_release -a
 ```bash
 adduser [user] [group]
 ```
+
+**Generate ssh key**
+```bash
+ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+```
