@@ -32,3 +32,8 @@ or
 ```bash
 lsb_release -a
 ```
+
+**Add user to a group**
+```bash
+adduser [user] [group]
+```
