@@ -22,5 +22,11 @@ _[source](https://serverfault.com/questions/716350/mount-nfs-volume-on-ubuntu-li
 sudo service nfs-kernel-server restart
 ```
 
+## List mounts
+
+```bash
+showmount -e localhost
+```
+
 ### Links:
 * [https://vitux.com/install-nfs-server-and-client-on-ubuntu/](https://vitux.com/install-nfs-server-and-client-on-ubuntu/)
