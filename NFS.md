@@ -28,5 +28,15 @@ sudo service nfs-kernel-server restart
 showmount -e localhost
 ```
 
+## Read / Write speedtest
+
+```bash
+time dd if=/dev/zero of=/mnt/nfs/testfile bs=16k count=128k
+```
+
+```bash
+time dd if=/mnt/nfs/testfile of=/dev/null bs=16k
+```
+
 ### Links:
 * [https://vitux.com/install-nfs-server-and-client-on-ubuntu/](https://vitux.com/install-nfs-server-and-client-on-ubuntu/)
