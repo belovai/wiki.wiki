@@ -38,6 +38,11 @@ lsb_release -a
 adduser [user] [group]
 ```
 
+**List all groups**
+```bash
+cut -d: -f1 /etc/group | sort
+```
+
 **Generate ssh key**
 ```bash
 ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
