@@ -37,3 +37,14 @@ Add a new server, where the hostname is your real dev hostname (e.g.: my-app.dev
 3) Xdebug configuration toolbar
 
 Select the server you just created and set the IDE key to `PHPSTORM`
+
+### You can start debugging
+
+For example: my-app.dev?XDEBUG_SESSION_START=PHPSTORM
+
+
+### Sources
+
+* https://dev.to/brpaz/docker-phpstorm-and-xdebug-the-definitive-guide-14og
+* https://www.jetbrains.com/help/phpstorm/configuring-xdebug.html
+* https://gist.github.com/manuelselbach/8a214ae012964b1d49d9fb019f5f5d7b
