@@ -47,3 +47,8 @@ cut -d: -f1 /etc/group | sort
 ```bash
 ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 ```
+
+**Recursive copy and keep permissions**
+```bash
+cp -rp from to
+```
